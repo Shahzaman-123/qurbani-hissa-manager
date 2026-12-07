@@ -1,0 +1,1 @@
+{"name":"qurbani-hissa-manager","private":true,"version":"1.0.0","type":"module","scripts":{"build":"node build.mjs"},"dependencies":{"hono":"^4.13.0"},"devDependencies":{"esbuild":"^0.25.0"}}
